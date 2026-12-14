@@ -1,4 +1,4 @@
-openai==3.60.0
-anthropic==2.14.0
+openai==3.66.0
+anthropic==2.20.0
 httpx==0.29.0
 tiktoken==0.14.0
